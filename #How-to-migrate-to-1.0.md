@@ -1,5 +1,3 @@
-# How to migrate to 1.0
-
 ### Now some options merged into single one.
 ##### Options
 *  ##### <code>RQ_DASHBOARD_REDIS_HOST</code>
