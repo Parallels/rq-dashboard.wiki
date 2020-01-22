@@ -1,1 +1,0 @@
-If you use deprecated old form options, you will be shown a warning plate in the app intarface.
