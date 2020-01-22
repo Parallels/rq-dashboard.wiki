@@ -1,4 +1,4 @@
-# How to migrate from 0.6 to 1.0
+# How to migrate to 1.0
 
 ### Now some options merged into single one.
 ##### Options
