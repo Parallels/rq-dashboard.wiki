@@ -1,7 +1,7 @@
 # How to migrate from 0.6 to 1.0
 
 ### Now some options merged into single one.
-##### So options
+##### Options
 *  ##### <code>RQ_DASHBOARD_REDIS_HOST</code>
 *  ##### <code>RQ_DASHBOARD_REDIS_PORT</code>
 *  ##### <code>RQ_DASHBOARD_REDIS_PASSWORD</code>
